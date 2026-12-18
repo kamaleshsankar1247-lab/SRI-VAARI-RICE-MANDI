@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 620 276">
+<rect width="620" height="276" fill="#faf0d8"/>
+<g opacity=".7" stroke="#b9956c" stroke-width="3" fill="none" stroke-linecap="round">
+  <path d="M470 40 v190"/><circle cx="470" cy="34" r="7" fill="#e7cfa6"/><path d="M450 236 h40"/>
+  <path d="M390 60 q80-14 160 0"/>
+  <path d="M396 62 l-26 66 M396 62 l26 66 M544 62 l-26 66 M544 62 l26 66" stroke-width="1.5"/>
+  <path d="M362 128 h68 q-6 18-34 18 q-28 0-34-18z" fill="#ecd6b0"/>
+</g>
+<g opacity=".8">
+  <path d="M402 276 q-14-50 6-86 q-8-12 6-18 h44 q14 6 6 18 q20 36 6 86z" fill="#ddd3c0" stroke="#8f8574" stroke-width="2"/>
+  <path d="M420 172 q16 10 32 0" stroke="#8f8574" stroke-width="2" fill="none"/>
+  <text x="438" y="236" font-family="Inter,Arial,sans-serif" font-size="16" font-weight="600" fill="#5f5547" text-anchor="middle">5 kg</text>
+  <rect x="510" y="180" width="96" height="96" rx="8" fill="#fbf8f1" stroke="#9a9488" stroke-width="2"/>
+  <rect x="500" y="172" width="116" height="10" rx="3" fill="#e5dfd3" stroke="#9a9488" stroke-width="1.5"/>
+  <circle cx="558" cy="232" r="24" fill="#f3e3c4" stroke="#9a9488" stroke-width="2"/>
+  <path d="M558 214 v6 M558 244 v6 M540 232 h6 M570 232 h6 M558 232 l10-10" stroke="#8a7a62" stroke-width="2" stroke-linecap="round"/>
+  <path d="M520 172 q-14-46 8-84 q-8-14 8-20 h40 q16 6 8 20 q22 38 8 84z" fill="#d8b47c" stroke="#9a7444" stroke-width="2"/>
+  <path d="M534 66 q22 12 44 0" stroke="#9a7444" stroke-width="2" fill="none"/>
+  <text x="556" y="128" font-family="Inter,Arial,sans-serif" font-size="16" font-weight="600" fill="#5a4326" text-anchor="middle">26 kg</text>
+</g>
+</svg>

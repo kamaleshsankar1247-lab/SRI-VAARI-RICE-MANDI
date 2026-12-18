@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 350 280">
+<rect width="350" height="280" fill="#faf0d8"/>
+<g opacity=".62" fill="none" stroke="#a08a66" stroke-width="1.3" stroke-linecap="round">
+  <path d="M150 95 Q230 82 345 90"/><path d="M155 108 Q240 98 345 104"/>
+  <path d="M175 122 Q250 110 345 118"/><path d="M200 138 Q270 126 345 132"/>
+  <path d="M168 98 L120 160 M200 96 L170 165 M232 94 L222 165 M264 93 L268 160 M296 92 L310 150 M326 91 L345 135"/>
+  <path d="M290 70 q12-14 24-6 q10-10 22 0 M262 66 q8-8 16-2" stroke-width="1.1"/>
+  <path d="M300 84 h40 l-4-10 h-10 l-4-6 h-8 l-4 6 h-6z" stroke-width="1.1"/>
+  <g stroke-width="1.4">
+    <path d="M18 270 C22 200 20 150 36 70"/><path d="M30 270 C34 210 40 160 60 95"/>
+    <path d="M44 270 C46 220 58 180 82 130"/><path d="M10 270 C8 220 2 190 -4 170"/>
+    <path d="M36 70 c4 6 6 12 4 18 M36 70 c-6 6 -8 12 -6 18 M40 84 c5 5 6 11 4 16 M34 86 c-6 5 -8 11 -6 16 M42 98 c5 5 6 10 3 15 M33 100 c-6 4 -7 10 -5 14"/>
+    <path d="M60 95 c5 5 7 11 5 17 M60 95 c-5 6 -6 12 -4 17 M64 108 c5 4 6 10 4 15 M57 110 c-6 4 -7 10 -5 14"/>
+    <path d="M82 130 c5 4 6 10 4 15 M82 130 c-5 5 -6 11 -4 15"/>
+  </g>
+</g>
+<g opacity=".7" stroke="#9c845f" stroke-width="1.6" stroke-linejoin="round">
+  <path d="M112 196 q-6 40 2 70 h56 q8-30 2-70 z" fill="#efe1c0"/><path d="M110 196 h64 q-4-12-32-12 q-28 0-32 12z" fill="#f6ecd6"/>
+  <path d="M168 186 q-8 46 2 82 h66 q10-36 2-82 z" fill="#efe1c0"/><path d="M166 186 h74 q-4-14-37-14 q-33 0-37 14z" fill="#f6ecd6"/>
+  <path d="M236 164 q-10 56 2 104 h82 q12-48 2-104 z" fill="#efe1c0"/><path d="M234 164 h92 q-6-18-46-18 q-40 0-46 18z" fill="#f8f0dd"/>
+  <g fill="#e7d4ad" stroke="none"><circle cx="262" cy="152" r="2"/><circle cx="275" cy="150" r="2"/><circle cx="288" cy="151" r="2"/><circle cx="300" cy="154" r="2"/><circle cx="282" cy="157" r="2"/><circle cx="195" cy="176" r="2"/><circle cx="208" cy="174" r="2"/><circle cx="220" cy="177" r="2"/></g>
+</g>
+<g opacity=".75" fill="#8a6f47" font-family="Georgia,serif" font-weight="700" text-anchor="middle">
+  <text x="141" y="238" font-size="20">5</text><text x="204" y="236" font-size="20">10</text><text x="280" y="222" font-size="20">26 kg</text>
+</g>
+</svg>

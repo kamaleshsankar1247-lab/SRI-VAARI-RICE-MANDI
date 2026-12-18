@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 620 276">
+<rect width="620" height="276" fill="#faf0d8"/>
+<g transform="translate(-6 -16)">
+<g opacity=".7" fill="none" stroke="#c8a96a" stroke-width="1.5" stroke-linecap="round">
+  <path d="M540 276 C548 200 560 120 600 30"/><path d="M560 276 C566 210 590 150 620 110"/><path d="M520 276 C520 200 500 110 470 50"/>
+  <g stroke-width="1.3"><path d="M600 30 c-8 4-12 10-12 16 M597 40 c-9 3-13 9-13 15 M593 50 c-9 3-13 9-13 15 M589 60 c-9 2-13 8-13 14 M600 30 c6 6 8 12 6 18 M598 44 c7 5 9 11 7 16 M594 56 c7 5 9 11 7 16"/>
+  <path d="M470 50 c8 2 13 7 14 13 M474 62 c8 2 13 7 14 13 M478 74 c8 2 13 7 14 13 M482 86 c8 2 12 7 13 13 M470 50 c-4 7-4 13-1 18 M472 64 c-4 7-4 13-1 18 M476 78 c-4 7-4 13-1 18"/></g>
+  <path d="M330 276 C370 240 410 225 455 222"/><g stroke-width="1.2"><path d="M350 260 c4-8 10-10 16-9 M366 248 c4-8 10-10 16-9 M382 238 c4-8 10-10 16-9 M398 231 c4-8 10-9 16-8 M354 266 c8 0 14 4 15 10 M370 254 c8 0 14 4 15 10 M386 244 c8 0 14 4 15 10"/></g>
+</g>
+<g opacity=".8">
+  <path d="M400 210 h120 q-4 52-60 54 q-56-2-60-54z" fill="#f4f1ea" stroke="#9a9488" stroke-width="2"/>
+  <path d="M404 222 q56 10 112 0" stroke="#b8b2a6" fill="none"/>
+  <path d="M406 210 q8-26 54-28 q46 2 54 28z" fill="#fff" stroke="#c9c2b4" stroke-width="1.2"/>
+  <g fill="#e2dccf"><ellipse cx="430" cy="200" rx="4" ry="2"/><ellipse cx="446" cy="192" rx="4" ry="2"/><ellipse cx="462" cy="196" rx="4" ry="2"/><ellipse cx="478" cy="190" rx="4" ry="2"/><ellipse cx="492" cy="200" rx="4" ry="2"/><ellipse cx="456" cy="204" rx="4" ry="2"/><ellipse cx="472" cy="204" rx="4" ry="2"/></g>
+  <g fill="none" stroke="#b5ad9f" stroke-width="2" stroke-linecap="round"><path d="M442 172 q-8-10 0-20 t0-20"/><path d="M460 168 q-8-10 0-20 t0-20"/><path d="M478 172 q-8-10 0-20 t0-20"/></g>
+  <path d="M528 276 q-10-40 4-70 q-6-14 8-20 h36 q14 6 8 20 q14 30 4 70z" fill="#c39a63" stroke="#9a7444" stroke-width="2"/>
+  <ellipse cx="558" cy="190" rx="22" ry="6" fill="#f4ecd8" stroke="#9a7444" stroke-width="1.5"/>
+  <path d="M540 220 h36 M538 240 h40 M540 258 h36" stroke="#a9834f" stroke-width="1.2" opacity=".6"/>
+</g>
+</g>
+</svg>
