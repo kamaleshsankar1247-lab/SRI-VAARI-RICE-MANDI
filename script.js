@@ -58,8 +58,8 @@ const store = {
 };
 const waLink = text => `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(text)}`;
 const byId = Object.fromEntries(PRODUCTS.map(p => [p.id, p]));
-const imgUrl = p => `assets/products/${p.photo}.webp`;
-const imgSmall = p => `assets/products/${p.photo}-360.webp`;   // phone-size copy (fast load)
+const imgUrl = p => `products/${p.photo}.webp`;
+const imgSmall = p => `products/${p.photo}-360.webp`;   // phone-size copy (fast load)
 const sizeOk = i => byId[i.id] && byId[i.id].sizes.includes(i.size);
 const rupee = n => '₹' + Number(n).toLocaleString('en-IN');
 // price of ONE bag/packet of this size (from the Google Sheet, or the optional per-kg price)
